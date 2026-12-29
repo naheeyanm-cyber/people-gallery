@@ -27,3 +27,6 @@ The app is written to `dist/PeopleGallery-win32-x64/`.
 
 ## Credits
 Face detection uses [@vladmandic/face-api](https://github.com/vladmandic/face-api) (MIT, see `app/vendor/face-api.LICENSE`).
+
+## License
+MIT, see [LICENSE](LICENSE).

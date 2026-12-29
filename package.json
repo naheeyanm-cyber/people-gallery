@@ -5,6 +5,7 @@
   "description": "On-device photo gallery with face grouping and tags",
   "main": "main.js",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "start": "electron .",
     "package": "electron-packager . PeopleGallery --platform=win32 --arch=x64 --out=dist --overwrite --icon=icon.ico --prune=true --ignore=\"^/(dist|test)($|/)\""
